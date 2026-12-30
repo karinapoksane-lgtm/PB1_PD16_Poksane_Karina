@@ -1,3 +1,3 @@
 
-print("Sveiks, Git!")
+print("Main zars")
 print("Feature zars aktīvs")
